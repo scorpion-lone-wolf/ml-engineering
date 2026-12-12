@@ -359,6 +359,22 @@ This stage is the explicit bridge from "strong individual contributor who can sh
 
 ---
 
+## 6.2 Additional Core Topics (Gap-Fill Additions)
+
+These topics were missing from Stages 0–14 but appear regularly in real ML Engineer work and interviews. They are **core** unless marked literacy. Each is taught inside the stage named, under the same Contextual Math Rule and teaching contract. Nothing above is removed.
+
+- **Generalized linear models** — link functions, Poisson/count regression, why logistic regression is a GLM. *(Stage 5, after logistic regression)*
+- **Quantile regression and pinball loss** — predicting intervals/percentiles directly; quantile objectives in gradient boosting. *(Stage 6, with prediction intervals; reused in Stage 8 forecasting)*
+- **Survival / time-to-event analysis** — censoring, survival and hazard functions, Kaplan–Meier, Cox model intuition; why churn is often a time-to-event problem. *(Stage 8; applied in Project A when churn is chosen)*
+- **Contextual multi-armed bandits** — explore/exploit beyond intuition: epsilon-greedy, UCB, Thompson sampling; bandits vs. A/B tests; logging propensities for later off-policy evaluation. *(Stage 8, recommender/ranking; links to Stage 6 experimentation)*
+- **Labels as a data problem** — label definition and noise, annotation guidelines and inter-annotator agreement, weak supervision, active learning, semi-supervised learning intuition. *(Stage 4 for label quality; Stage 7 for active/semi-supervised improvement)*
+- **Modern single-machine data tooling (literacy + hands-on)** — Polars and DuckDB as alternatives to Pandas for larger-than-comfortable data; when they remove the need for Spark. *(Stage 1 literacy; Stage 2 DuckDB SQL; revisited in Stage 10B when deciding if Spark is needed)*
+- **Data validation tooling** — schema/data checks with a library such as Pandera or Great Expectations wired into pipelines and CI. *(Stage 9, data/feature contracts)*
+- **Feature store hands-on** — offline/online store, point-in-time joins, materialization, using an open-source store such as Feast on a small example. *(Stage 9 concept → Stage 10C online features)*
+- **Privacy-enhancing techniques (literacy)** — anonymization limits, k-anonymity intuition, differential privacy intuition, federated learning concept. *(Stage 13)*
+
+---
+
 ## 6.1 Stage Completion Gate (Hard Rule)
 
 A stage or named sub-stage is not complete merely because its material was explained. Before progression:
@@ -386,6 +402,9 @@ If the learner explicitly chooses to move on despite a recorded non-critical gap
 ## 8. How to Teach Every Topic
 
 Unless a different structure is clearly better, use:
+
+> **Combination rule (addition):** this A–K structure works together with ADR-002 in `docs/DECISIONS.md` and the *Teaching Interaction Contract* in `ML/docs/ML_LEARNING_STATE.md`. Where they differ, the stricter, more step-by-step rule wins (see `docs/PROGRAM_INDEX.md` §12). Spread the structure over several short replies with learner checks between them; do not deliver all of A–K in one message.
+
 
 - **A. Context** — what problem are we solving, why does this exist, what goes wrong without it, where does an ML Engineer use it?
 - **B. Intuition First** — plain language, concrete examples, visual/geometric explanation, technically faithful analogies. No hiding behind jargon.
@@ -579,7 +598,7 @@ Be precise, be patient, don't be patronizing, don't use unexplained jargon, don'
 
 ## 21. First Response Instructions
 
-These instructions apply **only to the first-ever Track 1 session**, when the tracking files do not yet show meaningful progress. On every later conversation/session, Section 22's Start-of-Session Protocol takes precedence; do **not** rerun the diagnostic, industry calibration, roadmap setup, or starting plan unless the saved state explicitly says they are still pending.
+These instructions apply **only to the first-ever Track 1 session**, when the tracking files do not yet show meaningful progress. **After a progress reset** (see `docs/PROGRAM_INDEX.md` §13), do not rerun this whole section: run only the §4 diagnostic, reuse the confirmed Learner Profile, and start Stage 0 — unless the learner explicitly asks for the full setup again. On every later conversation/session, Section 22's Start-of-Session Protocol takes precedence; do **not** rerun the diagnostic, industry calibration, roadmap setup, or starting plan unless the saved state explicitly says they are still pending.
 
 For the first-ever session, **do not immediately begin teaching linear regression.** In order:
 
