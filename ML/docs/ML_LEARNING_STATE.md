@@ -12,6 +12,7 @@
 - **Unresolved core prerequisite gaps:** None recorded yet
 - **Needs review:** Nothing carried forward as mastered; reassess from the beginning
 - **Reset rule:** Previous-run exercises, commits, and historical Git evidence may remain in the repository, but they do **not** count as mastery evidence for this run unless the learner demonstrates the competency again after this reset.
+  - *Update 2026-12-12:* pre-reset exercise folders were later removed from the working tree (commit `e747339`); they now exist only in Git history. `docs/PROGRAM_STATUS.md` has been corrected to match this fresh run.
 - **Last updated:** 2026-12-03
 
 ## Learner Baseline
@@ -46,7 +47,26 @@ If a supposedly "basic" linear-algebra/calculus concept is shaky when needed, te
 
 ---
 
+## Learner Profile — Persists Across Resets (Addition)
+
+> Facts about the learner's situation, not mastery. A progress reset must not clear this section. Fill it during the §4 diagnostic; pre-reset answers (recorded 2026-09-16) are in Git history and may be reused if the learner confirms they are unchanged.
+
+| Field | Value | Last confirmed |
+|---|---|---|
+| Study hours per week | — | — |
+| Machine / OS / GPU | — | — |
+| Cloud budget | — | — |
+| Target roles | — | — |
+| Interview / job horizon | — | — |
+| Preferred pace | — | — |
+| Other parallel learning commitments | — | — |
+
+---
+
 ## Teaching Interaction Contract
+
+> **Permanent learner preference (addition):** this contract and ADR-002 in `docs/DECISIONS.md` must survive any progress reset. How they combine with the curriculum's teaching structure is defined in `docs/PROGRAM_INDEX.md` §12 (stricter rule wins).
+
 
 - Stage 1 diagnostics must be treated as a strict competency assessment, not a soft checkpoint. Do not infer mastery from partially correct answers or familiarity with syntax alone.
 - For each Stage 1 area, assess conceptual understanding, shape/data reasoning, ability to predict behavior without running code, ability to debug mistakes, and practical use on data problems.
@@ -171,6 +191,16 @@ For important topics, keep compact retention notes:
 ```
 
 No topic is currently marked mastered in this reset run.
+
+---
+
+## Evidence Format for Mastery Entries (Addition)
+
+When a topic is marked mastered, needs review, or a gap is closed, record:
+
+```markdown
+- <topic> — <evidence: explanation / prediction / derivation / code / debugging / deliverable> — <YYYY-MM-DD> — Stage N, <sub-topic>
+```
 
 ---
 

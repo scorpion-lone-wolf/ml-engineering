@@ -11,6 +11,7 @@
 - **Last verified completed deliverable:** None in this reset run
 - **Exact next work step:** Run the curriculum diagnostic, then begin Stage 0 — Environment and Engineering Setup from the start
 - **Reset rule:** Existing pre-reset exercise files and commits remain historical only and must not be counted as current-run implementation evidence until re-demonstrated after the reset.
+  - *Update 2026-12-12:* pre-reset exercise folders were removed from the working tree in commit `e747339`; they exist only in Git history.
 - **Last updated:** 2026-12-03
 
 ---
@@ -39,6 +40,31 @@
 | 12 — ML System Design | NOT STARTED | Multiple end-to-end design exercises + trade-off reviews | — |
 | 13 — Responsible/Professional ML | NOT STARTED | Governance/security/privacy/fairness/documentation/professional-engineering evidence | — |
 | 14 — Staff+ / Research / Technical Leadership | NOT STARTED | Paper/result reproduction, ablation/benchmark, technical RFC/review/incident-style exercises | — |
+
+---
+
+## Active Stage Sub-Topic Checklist (Addition)
+
+Stage-level rows above are too coarse to resume precisely. Keep a sub-topic checklist for the **active stage only**, taken from the curriculum's stage text (plus any §6.2 gap-fill topics tagged to that stage). Replace it when the stage changes; move the completed checklist into the history section.
+
+### Stage 0 — Environment and Engineering Setup (from `ML/ML_CURRICULUM.md` §6, Stage 0)
+
+- [ ] Python environment setup / virtual environments (ADR-001: Conda)
+- [ ] Jupyter vs. Python scripts; notebooks vs. production code
+- [ ] IDE workflow
+- [ ] Package management (pip fundamentals → `pyproject.toml` → lockfiles / uv per ADR-001)
+- [ ] Git/GitHub (+ `.gitignore`)
+- [ ] Basic Linux shell
+- [ ] Project directory structure (src layout, packages/modules)
+- [ ] Dependency files
+- [ ] Configuration management basics
+- [ ] Environment variables (config vs. secrets)
+- [ ] Logging basics
+- [ ] Debugging
+- [ ] Testing fundamentals
+- [ ] Clean-code practices
+- [ ] Reproducibility
+- [ ] **Deliverable:** reusable professional ML project template
 
 ---
 
