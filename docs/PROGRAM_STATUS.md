@@ -4,30 +4,32 @@
 
 ## Current Snapshot — AUTHORITATIVE (fresh run after 2026-12-03 reset)
 
-> **Correction recorded 2026-12-12:** the 2026-12-03 progress reset updated `ML/docs/ML_LEARNING_STATE.md` and `ML/docs/ML_MILESTONE_STATUS.md` but did not update this file. Because this file is read **second** in the start-of-session order, a mentor would have resumed at `scipy.spatial` (pre-reset position) instead of the fresh-run start. This snapshot is now the authoritative global position. The pre-reset snapshot is kept below, clearly marked historical.
-
-- **Program state:** ACTIVE — FRESH RUN
+- **Program state:** ACTIVE
 - **Active track:** Track 1 — Classical ML + Production ML/MLOps
-- **Track 1 state:** ACTIVE — fresh run (progress reset on 2026-12-03)
+- **Track 1 state:** ACTIVE
 - **Track 2 state:** LOCKED
-- **Current Track 1 stage:** Initial diagnostic before Stage 0
-- **Current sub-stage/topic:** Curriculum diagnostic (`ML/ML_CURRICULUM.md` §4) — depth/pace calibration only
-- **Last verified completed item (this run):** None
-- **Blocking prerequisite gap:** None recorded in this run
-- **Reset rule:** Pre-reset mastery and evidence do not count in this run unless re-demonstrated. Durable decisions in `docs/DECISIONS.md` (ADR-001, ADR-002) remain Accepted.
-- **Last updated:** 2026-12-12
+- **Current Track 1 stage:** Stage 0 — Environment and Engineering Setup
+- **Current sub-stage/topic:** 0.1.11 — Practical Exercise and Mastery Check (create and verify an actual project-local Conda environment on macOS)
+- **Last verified completed item (this run):** initial diagnostic and 0.1.10 integrated conceptual environment troubleshooting; practical gate pending
+- **Blocking prerequisite gap:** None recorded; detailed sys.path entries deferred and native extension return-conversion check not closed (non-blocking)
+- **Reset rule:** Pre-reset history is reference only; ADR-001, ADR-002 and ADR-003 remain Accepted.
+- **Last updated:** 2026-12-30
 
-## Exact Global Next Action (fresh run)
+## Exact Global Next Action
 
-Run the Track 1 initial diagnostic, then begin **Stage 0 — Environment and Engineering Setup** from the beginning. Deep Learning remains locked.
+Resume Stage 0 at 0.1.11 — Practical Exercise and Mastery Check (create and verify an actual project-local Conda environment on macOS). Deep Learning remains locked. Read docs/WEEKLY_PLAN.md after the normal startup read order and report the current week's goals and deliverable; preserve mastery gates and revise weekly targets when needed.
 
-## Exact Next Teaching Step (fresh run)
+## Exact Next Teaching Step
 
-Run the short diagnostic in `ML/ML_CURRICULUM.md` §4 (SQL, ML exposure, probability/statistics exposure, Linux/Git, Docker/cloud, study time, hardware/cloud budget, pace). Record learner-profile answers in `ML/docs/ML_LEARNING_STATE.md` → *Learner Profile*. Then start Stage 0's first topic.
+Run the actual Conda environment lab and mastery check, not another diagnostic or theory restart. After verified evidence, proceed to 0.2 — Jupyter vs. Python scripts.
 
-## Exact Next Practice / Engineering Step (fresh run)
+## Exact Next Practice / Engineering Step
 
-None until the diagnostic is complete. Stage 0 practice starts in a new current-run exercise folder; pre-reset exercise files are no longer in the working tree (removed in commit `e747339`) and exist only in Git history.
+Create a new current-run Stage 0 exercise folder and project-local Conda .venv; activate, verify interpreter/pip locations and versions, install a small dependency, verify import/version/location, test deactivation/reactivation and diagnose an environment mismatch. Capture actual outputs; do not commit .venv. No current-run exercise artifact exists yet.
+
+## Current weekly target
+
+Week 1 (2026-12-30 to 2027-01-05): finish the Stage 0 lab and remaining Stage 0 template work if mastery evidence permits. Aim for both tracks and all required projects within 8–10 months; 43-week target plan in docs/WEEKLY_PLAN.md, not a completion promise. Variable study hours; no fixed commitment. ADR-004 preserves weekly planning and gate constraints.
 
 ---
 
@@ -279,3 +281,9 @@ All must be true before changing Track 2 to `ACTIVE`:
 - Pre-reset exercise folders under `ML/exercises/` were removed from the working tree in commit `e747339`; paths referenced in the history above exist only in Git history.
 - ADR-001 and ADR-002 remain Accepted across the reset (see ADR-003).
 - Exact next action: initial diagnostic, then Stage 0 from the beginning.
+
+### 2026-12-30 — Fresh-run diagnostic and environment conceptual checkpoint
+
+- Diagnostic completed; self-report recorded in active learning-state profile. Conceptual environment coverage 0.1.1–0.1.10, with minor deferrals recorded and corrected pip lookup misconception.
+- No implementation evidence or stage completion; exact next action: 0.1.11 — Practical Exercise and Mastery Check (create and verify an actual project-local Conda environment on macOS).
+- Learner requested 8–10 month full-program target and weekly milestones. Added ADR-004 and docs/WEEKLY_PLAN.md; strict gates and curricula unchanged.
