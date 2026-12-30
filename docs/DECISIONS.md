@@ -32,6 +32,7 @@ Do **not** duplicate curriculum rules here. Curriculum requirements remain in th
 | ADR-001 | 2026-09-16 | Use Conda for local Python environment/interpreter management; teach pip fundamentals and introduce uv after packaging basics | Accepted |
 | ADR-002 | 2026-10-04 | Enforce step-by-step, understanding-first teaching with concrete relevant examples and no unexplained jumps | Accepted |
 | ADR-003 | 2026-12-03 (recorded 2026-12-12) | Fresh-run progress reset of Track 1; durable decisions and teaching contract carry over | Accepted |
+| ADR-004 | 2026-12-30 | 8–10 month target for both tracks and required projects; weekly evidence-based planning | Accepted |
 
 ---
 
@@ -159,3 +160,21 @@ Stage 0 lessons may still use Conda as decided in ADR-001. All mastery must be r
 
 ### Revisit Trigger
 Another reset request, or a change to the learner's machine/tooling.
+
+## ADR-004 — Weekly Milestones and 8–10 Month Completion Target
+
+- **Date:** 2026-12-30
+- **Status:** Accepted
+- **Applies to:** Both
+
+### Context
+Learner requests completion of both curricula and required projects in about 8–10 months, with weekly goals. Availability is variable and preferred pace remains slow/thorough. Hardware and cloud budget are constrained.
+
+### Decision
+Use docs/WEEKLY_PLAN.md for dated weekly target milestones, starting 2026-12-30. At startup read the plan after the authoritative state files; state the current week's topics and deliverables. At authorized updates record actual completion, evidence, remaining tasks and adjust downstream targets as needed. 43 weeks is the planning target; 8 months is a stretch. The proposed 20–30 hours/week is an estimate, not learner-confirmed. No stage or track gate is waived, no curriculum edits, no parallel tracks. Keep ADR-002 and mastery requirements unchanged. Weekly goals are planning, not evidence.
+
+### Rationale / alternatives
+A rolling evidence-based schedule makes pace visible without substituting deadlines for competence. Fixed deadlines with forced advancement and an open-ended plan without milestones were rejected. Reuse earlier labs for later portfolio components where the curricula permit, while completing the required final portfolio projects after stage gates.
+
+### Consequences / revisit trigger
+Full scope is ambitious at variable hours; review actual pace after two weeks and every four weeks thereafter. Carry over unfinished work, extend dates if needed, and require explicit learner agreement for any change of scope. No guarantee of title, readiness or deadline completion.
