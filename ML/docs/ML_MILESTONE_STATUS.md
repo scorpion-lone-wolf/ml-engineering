@@ -4,15 +4,15 @@
 
 ## Current Snapshot
 
-- **Track state:** ACTIVE — FRESH START
-- **Current stage:** Initial diagnostic before Stage 0
-- **Current implementation milestone:** None yet in this reset run
-- **Current project:** None
+- **Track state:** ACTIVE
+- **Current stage:** Stage 0 — Environment and Engineering Setup
+- **Current implementation milestone:** 0.1.11 — Practical Exercise and Mastery Check (create and verify an actual project-local Conda environment on macOS)
+- **Current project:** Stage 0 reusable template (not yet created)
 - **Last verified completed deliverable:** None in this reset run
-- **Exact next work step:** Run the curriculum diagnostic, then begin Stage 0 — Environment and Engineering Setup from the start
+- **Exact next work step:** 0.1.11 — Practical Exercise and Mastery Check (create and verify an actual project-local Conda environment on macOS)
 - **Reset rule:** Existing pre-reset exercise files and commits remain historical only and must not be counted as current-run implementation evidence until re-demonstrated after the reset.
   - *Update 2026-12-12:* pre-reset exercise folders were removed from the working tree in commit `e747339`; they exist only in Git history.
-- **Last updated:** 2026-12-03
+- **Last updated:** 2026-12-30
 
 ---
 
@@ -20,7 +20,7 @@
 
 | Stage | Status | Required Evidence / Deliverable | Evidence Location |
 |---|---|---|---|
-| 0 — Environment and Engineering Setup | NOT STARTED | Reusable professional ML project template; environment/reproducibility/testing workflow demonstrated | — |
+| 0 — Environment and Engineering Setup | PRACTICING | Reusable professional ML project template; environment/reproducibility/testing workflow demonstrated | — |
 | 1 — ML Python Ecosystem Checkpoint | NOT STARTED | Gap-focused scientific-Python/data tasks; messy-data mini work | — |
 | 2 — SQL and Data Handling | NOT STARTED | Correct ML-oriented SQL tasks including point-in-time/leakage reasoning | — |
 | 3 — Contextual Math/Probability/Stats Bridge | NOT STARTED | Integration checkpoint demonstrating prerequisites needed for upcoming algorithms | — |
@@ -49,7 +49,7 @@ Stage-level rows above are too coarse to resume precisely. Keep a sub-topic chec
 
 ### Stage 0 — Environment and Engineering Setup (from `ML/ML_CURRICULUM.md` §6, Stage 0)
 
-- [ ] Python environment setup / virtual environments (ADR-001: Conda)
+- [ ] Python environment setup / virtual environments (ADR-001: Conda) — 0.1.1–0.1.10 conceptual checks passed; practical 0.1.11 pending
 - [ ] Jupyter vs. Python scripts; notebooks vs. production code
 - [ ] IDE workflow
 - [ ] Package management (pip fundamentals → `pyproject.toml` → lockfiles / uv per ADR-001)
@@ -97,11 +97,11 @@ Evidence can include code, tests, experiment reports, design docs, benchmark rep
 
 ## Active Work
 
-Fresh run initialized. No stage is currently complete.
+Initial diagnostic and environment theory completed to conceptual checkpoint; no implementation or stage deliverable verified. Weekly targets: docs/WEEKLY_PLAN.md.
 
 ### Exact Next Engineering / Practice Step
 
-Run the curriculum's short initial diagnostic. Then start Stage 0 — Environment and Engineering Setup from the beginning and create/verify new current-run evidence before marking any milestone complete.
+Resume 0.1.11 — Practical Exercise and Mastery Check (create and verify an actual project-local Conda environment on macOS). Create a new current-run exercise folder; create and activate project-local Conda .venv; verify Python/pip paths and versions, install/import a small dependency, check deactivate/reactivate and diagnose wrong interpreter/pip. Require terminal output or code evidence. After passing, move to 0.2 notebooks vs scripts; no Stage 0 completion until template and gate pass.
 
 ---
 
@@ -135,3 +135,8 @@ Do not mark `COMPLETE` until all are evidenced:
 - All stage completion and active evidence markers were reset.
 - Existing pre-reset exercise artifacts remain in Git history/repository but do not count as current-run evidence until re-demonstrated.
 - Next step: curriculum diagnostic, then Stage 0 from the beginning.
+
+### 2026-12-30 — Initial diagnostic and environment theory checkpoint
+
+- Conceptual checks through 0.1.10 passed, including final troubleshooting; no actual exercise file or terminal output to register. Keep environment checklist unchecked until 0.1.11 passes.
+- Current-week target: Stage 0 template, subject to gates; see docs/WEEKLY_PLAN.md. Track 2 remains locked.
