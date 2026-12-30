@@ -178,3 +178,7 @@ A rolling evidence-based schedule makes pace visible without substituting deadli
 
 ### Consequences / revisit trigger
 Full scope is ambitious at variable hours; review actual pace after two weeks and every four weeks thereafter. Carry over unfinished work, extend dates if needed, and require explicit learner agreement for any change of scope. No guarantee of title, readiness or deadline completion.
+
+### ADR-004 addendum — 2026-12-30
+
+At learner request, formal weekly planning starts on 2027-01-01 instead of 2026-12-30. Each week runs Friday–Thursday (Week 1: January 1–7; Week 43: October 22–28, 2027). The original decision and all learning gates remain unchanged. Work before January 1 is outside the formal week numbering.
