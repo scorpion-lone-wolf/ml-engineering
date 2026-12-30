@@ -5,15 +5,15 @@
 ## Current Snapshot
 
 - **Track:** Track 1 — Classical ML + Production ML/MLOps
-- **State:** FRESH START
-- **Current stage:** Initial diagnostic before Stage 0
-- **Current topic:** Curriculum diagnostic — calibrate SQL, ML, probability/statistics exposure, Linux/Git, Docker/cloud, study time, hardware/cloud budget, and preferred pace
-- **Last mastered topic:** None in this reset run
-- **Unresolved core prerequisite gaps:** None recorded yet
-- **Needs review:** Nothing carried forward as mastered; reassess from the beginning
+- **State:** PRACTICING
+- **Current stage:** Stage 0 — Environment and Engineering Setup
+- **Current topic:** 0.1.11 — Practical Exercise and Mastery Check (create and verify an actual project-local Conda environment on macOS)
+- **Last verified conceptual checkpoint:** 0.1.10 — Integrated environment verification; practical mastery gate pending
+- **Unresolved core prerequisite gaps:** None demonstrated as blocking next lab
+- **Needs review:** individual sys.path entries deferred by learner; reinforce header/native extension concept briefly during relevant practice if needed; no full mastery claimed for 0.1 until hands-on evidence
 - **Reset rule:** Previous-run exercises, commits, and historical Git evidence may remain in the repository, but they do **not** count as mastery evidence for this run unless the learner demonstrates the competency again after this reset.
   - *Update 2026-12-12:* pre-reset exercise folders were later removed from the working tree (commit `e747339`); they now exist only in Git history. `docs/PROGRAM_STATUS.md` has been corrected to match this fresh run.
-- **Last updated:** 2026-12-03
+- **Last updated:** 2026-12-30
 
 ## Learner Baseline
 
@@ -53,12 +53,12 @@ If a supposedly "basic" linear-algebra/calculus concept is shaky when needed, te
 
 | Field | Value | Last confirmed |
 |---|---|---|
-| Study hours per week | — | — |
-| Machine / OS / GPU | — | — |
-| Cloud budget | — | — |
+| Study hours per week | Variable; no fixed commitment | 2026-12-30 |
+| Machine / OS / GPU | macOS, Apple Silicon, 8 GB RAM or less | 2026-12-30 |
+| Cloud budget | Up to INR 1,000/month | 2026-12-30 |
 | Target roles | — | — |
 | Interview / job horizon | — | — |
-| Preferred pace | — | — |
+| Preferred pace | Slow and thorough; target both tracks and required projects in 8–10 months, subject to mastery | 2026-12-30 |
 | Other parallel learning commitments | — | — |
 
 ---
@@ -91,15 +91,15 @@ If a supposedly "basic" linear-algebra/calculus concept is shaky when needed, te
 |---|---|---|
 | Core Python | ASSUMED SUFFICIENT | Curriculum assumption; do not reteach as a prerequisite course |
 | NumPy/Pandas/scientific Python | UNASSESSED | Re-evaluate in Stage 1 |
-| SQL | UNASSESSED | Initial diagnostic required |
-| ML fundamentals | UNASSESSED | Initial diagnostic required |
-| Probability | NOT ASSUMED | Curriculum requires first-principles teaching when needed |
-| Statistics | NOT ASSUMED | Curriculum requires first-principles teaching when needed |
+| SQL | Beginner (self-report) | Depth calibration only |
+| ML fundamentals | Basic (self-report) | Teach from first principles |
+| Probability | Basic exposure (self-report) | Not assumed mastered; first principles in context |
+| Statistics | Basic exposure (self-report) | Not assumed mastered; first principles in context |
 | Linear algebra | BASIC ASSUMPTION ONLY | Verify/review contextually when needed |
 | Calculus | BASIC ASSUMPTION ONLY | Verify/review contextually when needed |
-| Linux/Git | UNASSESSED | Initial diagnostic required |
-| Docker | UNASSESSED | Initial diagnostic required |
-| Cloud | UNASSESSED | Initial diagnostic required |
+| Linux/Git | Linux beginner; Git intermediate (self-report) | Verify during Stage 0 |
+| Docker | Beginner (self-report) | Verify in relevant stages |
+| Cloud | None (self-report) | Teach from first principles |
 | Spark/Kafka/Kubernetes | NO ASSUMPTION | Curriculum teaches from first principles |
 
 ---
@@ -108,8 +108,9 @@ If a supposedly "basic" linear-algebra/calculus concept is shaky when needed, te
 
 | Stage | Learning Status | Conceptual | Math/Stats | Coding | Applied Reasoning | Notes |
 |---|---|---:|---:|---:|---:|---|
-| 0 — Environment/Engineering Setup | NOT STARTED | — | N/A | — | — | Begin after initial diagnostic |
-| 1 — ML Python Ecosystem | NOT STARTED | — | — | — | — | |
+| 0 — Environment/Engineering Setup | PRACTICING | 0.1.1–0.1.10 checks passed (with noted deferrals) | N/A | Pending lab | Conceptual debugging passed | Next 0.1.11; all other Stage 0 topics pending |
+| 1 — ML Python Ecosystem | NOT STARTED | Individual sys.path entries | Learner explicitly deferred detailed breakdown; fundamentals passed | Revisit during module/import/project structure work | NEEDS REVIEW |
+| Native headers/include and return conversion | Header declarations, compilation and Python/C representation checks passed; final conversion question not answered before learner requested move on | Revisit briefly only when native dependency/build issues arise | NEEDS REVIEW | |
 | 2 — SQL/Data Handling | NOT STARTED | — | — | — | — | |
 | 3 — Contextual Math/Probability/Stats Bridge | NOT STARTED | — | — | — | — | Integration checkpoint, not standalone math course |
 | 4 — EDA/Preprocessing | NOT STARTED | — | — | — | — | |
@@ -153,7 +154,10 @@ None recorded yet. Add entries only when an actual gap is demonstrated.
 
 ## Misconception Log — Append Only
 
-No misconceptions recorded in the reset run yet.
+### 2026-12-30 — pip executable vs Python module lookup (resolved)
+- Learner initially expected python -m pip to fall back to another pip on PATH when pip was missing.
+- Correct model: shell finds Python via PATH, Python finds pip via its own module search paths; missing pip raises No module named pip under standard isolation.
+- Recheck: learner correctly predicted global pip for bare pip and failure for python -m pip; later integrated diagnosis confirmed this distinction.
 
 ```markdown
 ### YYYY-MM-DD — <Misconception>
@@ -190,7 +194,14 @@ For important topics, keep compact retention notes:
 - Evidence/project where used:
 ```
 
-No topic is currently marked mastered in this reset run.
+### 0.1 Python Environment Setup — conceptual evidence, 2026-12-30
+- 0.1.1–0.1.6: explained interpreter/PVM vs machine instructions, version compatibility, package import failure, shared site-packages, dependency conflicts and isolated environment behavior.
+- 0.1.7: predicted venv Python version, base vs local package lookup, pyvenv.cfg isolation flag, direct bin/python execution, code vs dist-info metadata; explained C compilation and function declaration/header inclusion. Detailed native extension return conversion was not checked to closure; learner requested wrap-up.
+- 0.1.8: reasoned through Conda vs venv, separate Python runtimes, base, named/path-based environments, dependency solving, cache reuse, Python upgrades, listing/removal.
+- 0.1.9: predicted PATH resolution, activation/deactivation, separate shell sessions, current directory independence, pip mismatch and IDE runtime mismatch; corrected pip module-lookup misconception.
+- 0.1.10: correctly identified sys.executable/version_info/prefix/base_prefix behavior including venv vs Conda, sys.path vs PATH, package version/location and integrated wrong-pip diagnosis. Detailed sys.path entries deferred by learner.
+- Final integrated check: correct project interpreter, bare pip resolves to base, project pip absent, install pip into project then use python -m pip to install NumPy. Exact required NumPy version pin explained by mentor.
+- Evidence is learner explanations/predictions in chat; no actual terminal runs or project artifacts supplied for this run. 0.1 practical mastery gate remains open.
 
 ---
 
@@ -208,13 +219,11 @@ When a topic is marked mastered, needs review, or a gap is closed, record:
 
 ### Next Teaching Step
 
-Run the curriculum's short **initial diagnostic** from Section 4. Use it only to calibrate depth and pace; do not use prior-run mastery to skip foundations.
-
-After the diagnostic, begin **Stage 0 — Environment and Engineering Setup** from the start.
+Resume 0.1.11 — Practical Exercise and Mastery Check (create and verify an actual project-local Conda environment on macOS). Do not restart theory; verify actual commands/output and remediate any failures. After passing 0.1, proceed to 0.2 Jupyter vs. Python scripts. Read docs/WEEKLY_PLAN.md for weekly goals; no skipping gates.
 
 ### Practice Before/With Next Lesson
 
-None. This is a fresh run.
+Create a new current-run exercise folder and project-local Conda .venv, activate, verify interpreter/pip/version/paths, install a small package and verify import, test deactivate/reactivate, diagnose a mismatch. Require actual output before marking environment setup mastered. Do not commit .venv.
 
 ---
 
@@ -227,3 +236,9 @@ None. This is a fresh run.
 - Previous exercise files and Git commits were intentionally left in the repository as historical artifacts.
 - Previous-run artifacts must not be treated as current-run evidence unless the learner demonstrates the relevant competency again after this reset.
 - Next step: run the curriculum's initial diagnostic, then begin Stage 0 from the start.
+
+### 2026-12-30 — Initial diagnostic and Stage 0 environment conceptual checkpoint
+
+- Initial diagnostic complete; self-reported baseline and study/hardware constraints recorded above. Target roles, job horizon and other commitments not confirmed.
+- Learner answered integrated conceptual troubleshooting correctly; no actual lab output or exercise files supplied.
+- Next: 0.1.11 — Practical Exercise and Mastery Check (create and verify an actual project-local Conda environment on macOS); then Stage 0 remaining topics in curriculum order. Weekly target plan established in docs/WEEKLY_PLAN.md; see ADR-004. No stage or project complete.
