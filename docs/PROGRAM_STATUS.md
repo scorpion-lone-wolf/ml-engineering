@@ -29,7 +29,7 @@ Create a new current-run Stage 0 exercise folder and project-local Conda .venv; 
 
 ## Current weekly target
 
-Week 1 (2026-12-30 to 2027-01-05): finish the Stage 0 lab and remaining Stage 0 template work if mastery evidence permits. Aim for both tracks and all required projects within 8–10 months; 43-week target plan in docs/WEEKLY_PLAN.md, not a completion promise. Variable study hours; no fixed commitment. ADR-004 preserves weekly planning and gate constraints.
+Upcoming Week 1 (2027-01-01 to 2027-01-07): finish the Stage 0 lab and remaining Stage 0 template work if mastery evidence permits. Aim for both tracks and all required projects within 8–10 months; 43-week target plan in docs/WEEKLY_PLAN.md, not a completion promise. Variable study hours; no fixed commitment. ADR-004 preserves weekly planning and gate constraints.
 
 ---
 
@@ -287,3 +287,7 @@ All must be true before changing Track 2 to `ACTIVE`:
 - Diagnostic completed; self-report recorded in active learning-state profile. Conceptual environment coverage 0.1.1–0.1.10, with minor deferrals recorded and corrected pip lookup misconception.
 - No implementation evidence or stage completion; exact next action: 0.1.11 — Practical Exercise and Mastery Check (create and verify an actual project-local Conda environment on macOS).
 - Learner requested 8–10 month full-program target and weekly milestones. Added ADR-004 and docs/WEEKLY_PLAN.md; strict gates and curricula unchanged.
+
+### 2026-12-30 — Weekly schedule date adjustment
+
+- Learner requested January 1, 2027 as formal Week 1 start; all 43 weeks shifted accordingly. No learning or milestone changes. Resume at 0.1.11.
