@@ -9,27 +9,27 @@
 - **Track 1 state:** ACTIVE
 - **Track 2 state:** LOCKED
 - **Current Track 1 stage:** Stage 0 — Environment and Engineering Setup
-- **Current sub-stage/topic:** 0.1.11 — Practical Exercise and Mastery Check (create and verify an actual project-local Conda environment on macOS)
-- **Last verified completed item (this run):** initial diagnostic and 0.1.10 integrated conceptual environment troubleshooting; practical gate pending
+- **Current sub-stage/topic:** 0.2 — Jupyter notebooks vs. Python scripts
+- **Last verified completed item (this run):** 0.1 Python Environment Setup MASTERED, including 0.1.11 practical lab and final gate (2026-12-31)
 - **Blocking prerequisite gap:** None recorded; detailed sys.path entries deferred and native extension return-conversion check not closed (non-blocking)
 - **Reset rule:** Pre-reset history is reference only; ADR-001, ADR-002 and ADR-003 remain Accepted.
-- **Last updated:** 2026-12-30
+- **Last updated:** 2026-12-31
 
 ## Exact Global Next Action
 
-Resume Stage 0 at 0.1.11 — Practical Exercise and Mastery Check (create and verify an actual project-local Conda environment on macOS). Deep Learning remains locked. Read docs/WEEKLY_PLAN.md after the normal startup read order and report the current week's goals and deliverable; preserve mastery gates and revise weekly targets when needed.
+Resume Stage 0 at 0.2 — Jupyter notebooks vs. Python scripts. Deep Learning remains locked. Read docs/WEEKLY_PLAN.md after the normal startup read order and report the current week's goals and deliverable; preserve mastery gates and revise weekly targets when needed.
 
 ## Exact Next Teaching Step
 
-Run the actual Conda environment lab and mastery check, not another diagnostic or theory restart. After verified evidence, proceed to 0.2 — Jupyter vs. Python scripts.
+Begin 0.2 with the concrete problem of exploratory work versus repeatable execution. Teach notebook/script differences one concept at a time; verify understanding. Do not repeat 0.1.
 
 ## Exact Next Practice / Engineering Step
 
-Create a new current-run Stage 0 exercise folder and project-local Conda .venv; activate, verify interpreter/pip locations and versions, install a small dependency, verify import/version/location, test deactivation/reactivation and diagnose an environment mismatch. Capture actual outputs; do not commit .venv. No current-run exercise artifact exists yet.
+Use the existing local Stage 0 environment for a small notebook-versus-script exercise; have the learner execute and compare the same simple Python workflow in both forms, explain when to use each and when to extract reusable logic into modules. Guide setup only as needed; require evidence before closing 0.2. Do not advance to 0.3 until its gate passes. No tracked current-run source artifact has been supplied.
 
 ## Current weekly target
 
-Upcoming Week 1 (2027-01-01 to 2027-01-07): finish the Stage 0 lab and remaining Stage 0 template work if mastery evidence permits. Aim for both tracks and all required projects within 8–10 months; 43-week target plan in docs/WEEKLY_PLAN.md, not a completion promise. Variable study hours; no fixed commitment. ADR-004 preserves weekly planning and gate constraints.
+Upcoming Week 1 (2027-01-01 to 2027-01-07): 0.1 lab already mastered before formal Week 1; finish remaining topics 0.2–0.15 and Stage 0 template/gate if mastery evidence permits. Aim for both tracks and all required projects within 8–10 months; 43-week target plan in docs/WEEKLY_PLAN.md, not a completion promise. Variable study hours; no fixed commitment. ADR-004 preserves weekly planning and gate constraints.
 
 ---
 
@@ -291,3 +291,9 @@ All must be true before changing Track 2 to `ACTIVE`:
 ### 2026-12-30 — Weekly schedule date adjustment
 
 - Learner requested January 1, 2027 as formal Week 1 start; all 43 weeks shifted accordingly. No learning or milestone changes. Resume at 0.1.11.
+
+### 2026-12-31 — Stage 0 environment mastery passed
+
+- 0.1.11 practical lab and final prediction check passed with learner terminal screenshots and explanations (E-0001). Environment setup 0.1 MASTERED, Stage 0 remains in progress; Track 2 LOCKED.
+- Non-blocking review deferrals remain. No Stage 0 template completed, no source files submitted for commit, no study hours supplied. Weekly plan dates and gates unchanged; progress precedes formal Week 1.
+- Exact continuation: 0.2 Jupyter notebooks vs. Python scripts.

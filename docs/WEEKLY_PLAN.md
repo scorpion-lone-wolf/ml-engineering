@@ -56,8 +56,8 @@
 
 ## Upcoming week — Week 1 (2027-01-01 to 2027-01-07)
 
-- Immediate next step: 0.1.11 — Practical Exercise and Mastery Check (create and verify an actual project-local Conda environment on macOS). Create a new current-run Stage 0 exercise folder, create/activate Conda .venv, verify Python/pip locations and versions, install a small dependency, verify import/version/location, test deactivate/reactivate and diagnose a mismatch. Capture actual command output; don't commit the environment itself.
-- Then in curriculum order: 0.2 notebooks vs scripts; 0.3 IDE workflow; 0.4 pip fundamentals and tooling, 0.5 Git/GitHub, 0.6 Linux, 0.7 structure, 0.8 dependency files/locking, 0.9–0.15 config/env vars/logging/debugging/testing/clean code/reproducibility. Use one reusable template. Exact ordering/depth remains subject to canonical stage and ADR-001 (pip → pyproject → uv).
+- Completed before Week 1: 0.1 Python Environment Setup, including practical 0.1.11 lab and final mastery check (2026-12-31; E-0001). No need to repeat the environment lab. The project-local Conda .venv stays untracked.
+- Immediate next step and remaining Week 1 targets, in curriculum order: 0.2 notebooks vs scripts; 0.3 IDE workflow; 0.4 pip fundamentals and tooling, 0.5 Git/GitHub, 0.6 Linux, 0.7 structure, 0.8 dependency files/locking, 0.9–0.15 config/env vars/logging/debugging/testing/clean code/reproducibility. Use one reusable template. Exact ordering/depth remains subject to canonical stage and ADR-001 (pip → pyproject → uv).
 - End-of-week target: reproducible project template with README, safe config, versioned dependencies, logs, tests and clean recreation evidence; stage gate only if demonstrated. If not, carry remaining work into Week 2; adjust downstream targets. No fixed hours have been committed by learner.
 
 ## Weekly review log (append only)
@@ -65,3 +65,5 @@
 - 2026-12-30: plan established; initial diagnostic complete, environment theory through 0.1.10 conceptually checked; practical evidence pending. No weekly hours or future milestones yet verified.
 
 - 2026-12-30: learner requested January 1, 2027 as the schedule start. Shifted all 43 weeks by two days; existing learning evidence and scope unchanged. December 30–31 are outside the formal weekly schedule.
+
+- 2026-12-31 (pre-Week 1): 0.1 mastered with terminal screenshots and final reasoning gate; E-0001 recorded in ML milestone status. Remaining Week 1 target: 0.2–0.15 and reusable template/gate. Actual hours not provided. No week elapsed; no schedule revision or carryover needed; 43-week dates remain targets.

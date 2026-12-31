@@ -7,13 +7,13 @@
 - **Track:** Track 1 — Classical ML + Production ML/MLOps
 - **State:** PRACTICING
 - **Current stage:** Stage 0 — Environment and Engineering Setup
-- **Current topic:** 0.1.11 — Practical Exercise and Mastery Check (create and verify an actual project-local Conda environment on macOS)
-- **Last verified conceptual checkpoint:** 0.1.10 — Integrated environment verification; practical mastery gate pending
-- **Unresolved core prerequisite gaps:** None demonstrated as blocking next lab
-- **Needs review:** individual sys.path entries deferred by learner; reinforce header/native extension concept briefly during relevant practice if needed; no full mastery claimed for 0.1 until hands-on evidence
+- **Current topic:** 0.2 — Jupyter notebooks vs. Python scripts (not started; next lesson)
+- **Last verified checkpoint:** 0.1 — Python Environment Setup MASTERED; 0.1.11 practical lab and final gate passed on 2026-12-31
+- **Unresolved core prerequisite gaps:** None demonstrated as blocking next topic
+- **Needs review:** individual sys.path entries deferred by learner; reinforce header/native extension return conversion briefly when relevant. Both are non-blocking review items; 0.1 practical scope is mastered.
 - **Reset rule:** Previous-run exercises, commits, and historical Git evidence may remain in the repository, but they do **not** count as mastery evidence for this run unless the learner demonstrates the competency again after this reset.
   - *Update 2026-12-12:* pre-reset exercise folders were later removed from the working tree (commit `e747339`); they now exist only in Git history. `docs/PROGRAM_STATUS.md` has been corrected to match this fresh run.
-- **Last updated:** 2026-12-30
+- **Last updated:** 2026-12-31
 
 ## Learner Baseline
 
@@ -108,7 +108,7 @@ If a supposedly "basic" linear-algebra/calculus concept is shaky when needed, te
 
 | Stage | Learning Status | Conceptual | Math/Stats | Coding | Applied Reasoning | Notes |
 |---|---|---:|---:|---:|---:|---|
-| 0 — Environment/Engineering Setup | PRACTICING | 0.1.1–0.1.10 checks passed (with noted deferrals) | N/A | Pending lab | Conceptual debugging passed | Next 0.1.11; all other Stage 0 topics pending |
+| 0 — Environment/Engineering Setup | PRACTICING | 0.1 mastered (with non-blocking deferrals) | N/A | Environment lab verified from learner terminal screenshots | Integrated troubleshooting and final prediction gate passed | Next 0.2; remaining Stage 0 topics pending |
 | 1 — ML Python Ecosystem | NOT STARTED | Individual sys.path entries | Learner explicitly deferred detailed breakdown; fundamentals passed | Revisit during module/import/project structure work | NEEDS REVIEW |
 | Native headers/include and return conversion | Header declarations, compilation and Python/C representation checks passed; final conversion question not answered before learner requested move on | Revisit briefly only when native dependency/build issues arise | NEEDS REVIEW | |
 | 2 — SQL/Data Handling | NOT STARTED | — | — | — | — | |
@@ -173,7 +173,8 @@ None recorded yet. Add entries only when an actual gap is demonstrated.
 
 | Topic | Reason | Review Trigger/Date | Status |
 |---|---|---|---|
-| — | — | — | — |
+| Individual `sys.path` entries | Learner deferred detailed breakdown; fundamentals verified | Module/import/project structure work | NEEDS REVIEW |
+| Native extension return conversion | Final detailed question not closed; non-blocking | Relevant native dependency/build issue | NEEDS REVIEW |
 
 ---
 
@@ -205,6 +206,15 @@ For important topics, keep compact retention notes:
 
 ---
 
+### 0.1 Python Environment Setup — MASTERED, 2026-12-31
+- Actual terminal screenshots: created `ML/exercises/stage_00_environment/.venv` with Conda on macOS arm64; activated/deactivated/reactivated successfully. Base Python 3.13.9 and NumPy 2.4.6; project Python 3.12.0 and NumPy 2.6.0; distinct executable and import paths. `sys.prefix` and `sys.base_prefix` both pointed to project prefix. Both pip checks reported 26.2.1 under project Python 3.12. Installed NumPy with `python -m pip install numpy` and checked version and `__file__`.
+- Learner independently corrected `print -c` to `python -c`. Explained isolation, shell PATH vs Python module search (minor wording refined), persistence after deactivation, and direct interpreter invocation.
+- Simulated mismatch: identified base pip vs project Python, correctly avoided assuming pip module absent, proposed `python -m pip --version`, `conda install pip` in active target and `python -m pip install numpy`. Mentor reinforced explicit prefix and version/location verification; no actual broken environment was created or modified.
+- Final prediction gate: all five concepts correct; minor missing dot in `./.venv/bin/python -m pip install pandas` corrected by mentor. Direct invocation/pandas installation were predictions, not executed. No pandas installation claimed.
+- Evidence: learner screenshots and answers, not independently executed on learner machine. No source file submitted; `.venv/` excluded. No Stage 0 completion claim.
+
+---
+
 ## Evidence Format for Mastery Entries (Addition)
 
 When a topic is marked mastered, needs review, or a gap is closed, record:
@@ -219,11 +229,11 @@ When a topic is marked mastered, needs review, or a gap is closed, record:
 
 ### Next Teaching Step
 
-Resume 0.1.11 — Practical Exercise and Mastery Check (create and verify an actual project-local Conda environment on macOS). Do not restart theory; verify actual commands/output and remediate any failures. After passing 0.1, proceed to 0.2 Jupyter vs. Python scripts. Read docs/WEEKLY_PLAN.md for weekly goals; no skipping gates.
+Resume 0.2 — Jupyter notebooks vs. Python scripts. Start with the concrete problem of exploratory work versus repeatable execution; teach one concept at a time, check understanding, and do not repeat completed 0.1. Read docs/WEEKLY_PLAN.md for weekly goals; no skipping gates.
 
 ### Practice Before/With Next Lesson
 
-Create a new current-run exercise folder and project-local Conda .venv, activate, verify interpreter/pip/version/paths, install a small package and verify import, test deactivate/reactivate, diagnose a mismatch. Require actual output before marking environment setup mastered. Do not commit .venv.
+Use the existing local Stage 0 environment for a small notebook-versus-script exercise; have the learner execute and compare the same simple Python workflow in both forms, explain when to use each and when to extract reusable logic into modules. Guide setup only as needed; require evidence before closing 0.2. Do not advance to 0.3 until its gate passes.
 
 ---
 
@@ -242,3 +252,9 @@ Create a new current-run exercise folder and project-local Conda .venv, activate
 - Initial diagnostic complete; self-reported baseline and study/hardware constraints recorded above. Target roles, job horizon and other commitments not confirmed.
 - Learner answered integrated conceptual troubleshooting correctly; no actual lab output or exercise files supplied.
 - Next: 0.1.11 — Practical Exercise and Mastery Check (create and verify an actual project-local Conda environment on macOS); then Stage 0 remaining topics in curriculum order. Weekly target plan established in docs/WEEKLY_PLAN.md; see ADR-004. No stage or project complete.
+
+### 2026-12-31 — Environment practical mastery completed
+
+- Seven-step 0.1.11 lab passed with terminal screenshots, reasoning and final prediction gate; detailed evidence recorded in the mastery notes above. 0.1 MASTERED; Stage 0 remains PRACTICING.
+- Pip mismatch misconception reassessed and resolved; stronger version/path checks reinforced. Non-blocking review items retained. No actual source artifact or study hours supplied.
+- Next: 0.2 Jupyter notebooks vs. Python scripts; no restart of completed environment topics.
