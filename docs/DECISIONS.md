@@ -33,6 +33,7 @@ Do **not** duplicate curriculum rules here. Curriculum requirements remain in th
 | ADR-002 | 2026-10-04 | Enforce step-by-step, understanding-first teaching with concrete relevant examples and no unexplained jumps | Accepted |
 | ADR-003 | 2026-12-03 (recorded 2026-12-12) | Fresh-run progress reset of Track 1; durable decisions and teaching contract carry over | Accepted |
 | ADR-004 | 2026-12-30 | 8–10 month target for both tracks and required projects; weekly evidence-based planning | Accepted |
+| ADR-005 | 2027-01-01 | GitHub-first exercise code review; runtime evidence via text or screenshots when needed | Accepted |
 
 ---
 
@@ -182,3 +183,21 @@ Full scope is ambitious at variable hours; review actual pace after two weeks an
 ### ADR-004 addendum — 2026-12-30
 
 At learner request, formal weekly planning starts on 2027-01-01 instead of 2026-12-30. Each week runs Friday–Thursday (Week 1: January 1–7; Week 43: October 22–28, 2027). The original decision and all learning gates remain unchanged. Work before January 1 is outside the formal week numbering.
+
+## ADR-005 — GitHub-first Exercise Review and Runtime Evidence
+
+- **Date:** 2027-01-01
+- **Status:** Accepted
+- **Applies to:** Both
+
+### Context
+Learner requested that routine exercise code be reviewed from pushed GitHub commits instead of requiring screenshots for every step. This matches the repository-backed learning workflow.
+
+### Decision
+When learner says exercise code is pushed, retrieve latest remote branch (or supplied commit), inspect the relevant files and review the actual implementation. Accept pasted terminal output, committed notebook outputs, test results and learner observations as appropriate runtime evidence; request screenshots only when visual/IDE-specific evidence is necessary. Distinguish source inspection, saved output, learner report and independently executed tests. Code presence alone does not prove runtime correctness or mastery. Do not write exercise solutions without request; preserve ADR-002 gates. Do not commit/push mentor changes without authorized update.
+
+### Rationale / alternatives
+Repository-based review reduces screenshot friction and supports durable source evidence. Screenshots-only rejected as unnecessary for source inspection; code-only mastery rejected because runtime behavior and understanding still need evidence.
+
+### Consequences / revisit trigger
+Learner must push relevant exercise files for remote review; unpushed local files cannot be inspected. Never commit .venv, secrets or large datasets/models. Request additional runtime evidence when code or saved outputs are insufficient. Revisit if connector access or workflow changes.

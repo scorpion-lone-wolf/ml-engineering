@@ -6,13 +6,13 @@
 
 - **Track state:** ACTIVE
 - **Current stage:** Stage 0 — Environment and Engineering Setup
-- **Current implementation milestone:** 0.2 — Jupyter notebooks vs. Python scripts
-- **Current project:** Stage 0 reusable template (not yet created); local environment lab completed
-- **Last verified completed deliverable:** 0.1 environment practical lab (terminal screenshots); no Stage 0 template or portfolio deliverable yet
-- **Exact next work step:** 0.2 — Jupyter notebooks vs. Python scripts
+- **Current implementation milestone:** 0.4 — Package management and pip
+- **Current project:** Stage 0 reusable template (in progress through environment, notebook/script/module and IDE exercises; final template not yet complete)
+- **Last verified completed deliverable:** 0.2 notebook/script/shared-module and 0.3 IDE workflow labs; no completed Stage 0 template or portfolio deliverable yet
+- **Exact next work step:** 0.4 — Package management and pip
 - **Reset rule:** Existing pre-reset exercise files and commits remain historical only and must not be counted as current-run implementation evidence until re-demonstrated after the reset.
   - *Update 2026-12-12:* pre-reset exercise folders were removed from the working tree in commit `e747339`; they exist only in Git history.
-- **Last updated:** 2026-12-31
+- **Last updated:** 2027-01-01
 
 ---
 
@@ -20,7 +20,7 @@
 
 | Stage | Status | Required Evidence / Deliverable | Evidence Location |
 |---|---|---|---|
-| 0 — Environment and Engineering Setup | PRACTICING | Reusable professional ML project template; environment/reproducibility/testing workflow demonstrated | E-0001 (environment lab only) |
+| 0 — Environment and Engineering Setup | PRACTICING | Reusable professional ML project template; environment/reproducibility/testing workflow demonstrated | E-0001–E-0003 (environment, notebook/script and IDE labs) |
 | 1 — ML Python Ecosystem Checkpoint | NOT STARTED | Gap-focused scientific-Python/data tasks; messy-data mini work | — |
 | 2 — SQL and Data Handling | NOT STARTED | Correct ML-oriented SQL tasks including point-in-time/leakage reasoning | — |
 | 3 — Contextual Math/Probability/Stats Bridge | NOT STARTED | Integration checkpoint demonstrating prerequisites needed for upcoming algorithms | — |
@@ -50,8 +50,8 @@ Stage-level rows above are too coarse to resume precisely. Keep a sub-topic chec
 ### Stage 0 — Environment and Engineering Setup (from `ML/ML_CURRICULUM.md` §6, Stage 0)
 
 - [x] Python environment setup / virtual environments (ADR-001: Conda) — 0.1 MASTERED; practical 0.1.11 passed (E-0001, 2026-12-31)
-- [ ] Jupyter vs. Python scripts; notebooks vs. production code
-- [ ] IDE workflow
+- [x] Jupyter vs. Python scripts; notebooks vs. production code — 0.2 MASTERED (E-0002, 2027-01-01)
+- [x] IDE workflow — 0.3 MASTERED (E-0003, 2027-01-01)
 - [ ] Package management (pip fundamentals → `pyproject.toml` → lockfiles / uv per ADR-001)
 - [ ] Git/GitHub (+ `.gitignore`)
 - [ ] Basic Linux shell
@@ -89,6 +89,9 @@ Add evidence instead of writing "done" without proof.
 |---|---|---|---|---|---|
 | E-0001 | Stage 0 / 0.1 | Learner terminal screenshots + reasoning | Local `ML/exercises/stage_00_environment/.venv` (ignored); learning-state mastery notes | Conda creation, activation, separate Python and pip paths, NumPy installation/import/version/location, reactivation persistence; simulated mismatch and prediction gate | Screenshots reviewed; reasoning checked; not independently executed; no tracked exercise source |
 
+| E-0002 | Stage 0 / 0.2 | Source, saved notebook outputs, screenshots, reasoning | `ML/exercises/stage_00_environment/{analysis.py,preprocessing.py,exploration.ipynb}` at `9b1b5d9239c86a5add9926e51ace028365411540` | Correct kernel, hidden-state demonstration, equivalent script, shared filter, final mastery gate | Source and saved notebook outputs verified on GitHub; screenshots and answers reviewed; no independent execution |
+| E-0003 | Stage 0 / 0.3 | Source, pasted runtime output, learner debugger observations, reasoning | `ML/exercises/stage_00_environment/verify_ide.py` at `9b1b5d9239c86a5add9926e51ace028365411540`; existing preprocessing module | IDE-selected interpreter, correct runtime versions, static vs runtime diagnosis, function stepping, final mastery gate | Source verified on GitHub; runtime and debugger observations learner-provided; actual Step Out not observed |
+
 Previous-run repository artifacts are historical and are deliberately excluded from the active evidence registry. They can be added back only when the learner re-demonstrates the corresponding competency in this reset run.
 
 Evidence can include code, tests, experiment reports, design docs, benchmark reports, deployment manifests, dashboards, postmortems, project retrospectives, and mastery-review notes.
@@ -97,11 +100,11 @@ Evidence can include code, tests, experiment reports, design docs, benchmark rep
 
 ## Active Work
 
-Initial diagnostic and environment lab completed; 0.1 mastered. Stage 0 template and all remaining Stage 0 items pending. Weekly targets: docs/WEEKLY_PLAN.md.
+Initial diagnostic and 0.1–0.3 labs/gates completed. Current-run exercise files present remotely. Remaining Stage 0 topics 0.4–0.15 and final reusable template/gate pending. Weekly targets: docs/WEEKLY_PLAN.md.
 
 ### Exact Next Engineering / Practice Step
 
-Use the existing local Stage 0 environment for a small notebook-versus-script exercise; have the learner execute and compare the same simple Python workflow in both forms, explain when to use each and when to extract reusable logic into modules. Guide setup only as needed; require evidence before closing 0.2. Do not advance to 0.3 until its gate passes. No Stage 0 completion until template and gate pass.
+Use the existing Stage 0 project-local Conda .venv to inspect installed packages and their dependency metadata (e.g., pip list/show/check), predict effects of installs/version constraints, and verify outcomes with small safe exercises. Use a disposable environment for intentional conflicts if needed. Require learner reasoning and actual evidence; review pushed code and accept pasted terminal outputs per ADR-005. No Stage 0 completion until template and gate pass.
 
 ---
 
@@ -146,3 +149,8 @@ Do not mark `COMPLETE` until all are evidenced:
 - E-0001 registered: actual learner terminal evidence for environment creation, activation, interpreter/pip/package verification and deactivation/reactivation; simulated mismatch reasoning and final prediction gate passed.
 - Base: Python 3.13.9, NumPy 2.4.6; project: Python 3.12.0, pip 26.2.1, NumPy 2.6.0. No tracked source file supplied; local `.venv/` intentionally not committed.
 - Environment checkbox closed; reusable template still pending. Next: 0.2 Jupyter notebooks vs. Python scripts.
+
+### 2027-01-01 — 0.2 and 0.3 practical mastery passed
+
+- E-0002 and E-0003 added. Learner's four exercise files verified in the latest parent commit `9b1b5d9239c86a5add9926e51ace028365411540`; files already pushed by learner and retained unchanged. Notebook saved outputs `[40, 50]`, 45.0 verified; runtime screenshots/text and debugger observations reviewed with limitations noted.
+- Stage 0 checklist has 3 of 15 learning topics checked; final template and stage gate pending. Next 0.4 package management/pip. No study hours supplied.

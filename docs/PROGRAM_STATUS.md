@@ -9,27 +9,27 @@
 - **Track 1 state:** ACTIVE
 - **Track 2 state:** LOCKED
 - **Current Track 1 stage:** Stage 0 — Environment and Engineering Setup
-- **Current sub-stage/topic:** 0.2 — Jupyter notebooks vs. Python scripts
-- **Last verified completed item (this run):** 0.1 Python Environment Setup MASTERED, including 0.1.11 practical lab and final gate (2026-12-31)
+- **Current sub-stage/topic:** 0.4 — Package management and pip
+- **Last verified completed item (this run):** 0.3 IDE workflow MASTERED (2027-01-01); 0.2 notebooks/scripts and 0.1 environment setup also MASTERED
 - **Blocking prerequisite gap:** None recorded; detailed sys.path entries deferred and native extension return-conversion check not closed (non-blocking)
 - **Reset rule:** Pre-reset history is reference only; ADR-001, ADR-002 and ADR-003 remain Accepted.
-- **Last updated:** 2026-12-31
+- **Last updated:** 2027-01-01
 
 ## Exact Global Next Action
 
-Resume Stage 0 at 0.2 — Jupyter notebooks vs. Python scripts. Deep Learning remains locked. Read docs/WEEKLY_PLAN.md after the normal startup read order and report the current week's goals and deliverable; preserve mastery gates and revise weekly targets when needed.
+Resume Stage 0 at 0.4 — Package management and pip. Deep Learning remains locked. Read docs/WEEKLY_PLAN.md after the normal startup read order and report the current week's goals and deliverable; preserve mastery gates and revise weekly targets when needed.
 
 ## Exact Next Teaching Step
 
-Begin 0.2 with the concrete problem of exploratory work versus repeatable execution. Teach notebook/script differences one concept at a time; verify understanding. Do not repeat 0.1.
+Start 0.4 with direct vs. transitive dependencies and the problem of compatible versions/dependency resolution. Verify already-demonstrated pip/interpreter knowledge briefly rather than repeat 0.1–0.3; teach one concept at a time. Cover pip fundamentals before pyproject.toml and uv per ADR-001. After the 0.4 gate, move to 0.5 Git/GitHub.
 
 ## Exact Next Practice / Engineering Step
 
-Use the existing local Stage 0 environment for a small notebook-versus-script exercise; have the learner execute and compare the same simple Python workflow in both forms, explain when to use each and when to extract reusable logic into modules. Guide setup only as needed; require evidence before closing 0.2. Do not advance to 0.3 until its gate passes. No tracked current-run source artifact has been supplied.
+Use the existing Stage 0 project-local Conda .venv to inspect installed packages and their dependency metadata (e.g., pip list/show/check), predict effects of installs/version constraints, and verify outcomes with small safe exercises. Use a disposable environment for intentional conflicts if needed. Require learner reasoning and actual evidence; review pushed code and accept pasted terminal outputs per ADR-005. No Stage 0 completion until template and gate pass.
 
 ## Current weekly target
 
-Upcoming Week 1 (2027-01-01 to 2027-01-07): 0.1 lab already mastered before formal Week 1; finish remaining topics 0.2–0.15 and Stage 0 template/gate if mastery evidence permits. Aim for both tracks and all required projects within 8–10 months; 43-week target plan in docs/WEEKLY_PLAN.md, not a completion promise. Variable study hours; no fixed commitment. ADR-004 preserves weekly planning and gate constraints.
+Current Week 1 (2027-01-01 to 2027-01-07): 0.1–0.3 mastered, 3/15 topic count; Jan 1 suggested targets complete. Jan 2 suggested targets: 0.4 package management and 0.5 Git/GitHub. Finish 0.4–0.15 and Stage 0 template/gate if mastery permits. Aim for both tracks and all required projects within 8–10 months; 43-week target plan in docs/WEEKLY_PLAN.md, not a completion promise. Variable study hours; no fixed commitment. ADR-004 preserves weekly planning and gate constraints.
 
 ---
 
@@ -297,3 +297,9 @@ All must be true before changing Track 2 to `ACTIVE`:
 - 0.1.11 practical lab and final prediction check passed with learner terminal screenshots and explanations (E-0001). Environment setup 0.1 MASTERED, Stage 0 remains in progress; Track 2 LOCKED.
 - Non-blocking review deferrals remain. No Stage 0 template completed, no source files submitted for commit, no study hours supplied. Weekly plan dates and gates unchanged; progress precedes formal Week 1.
 - Exact continuation: 0.2 Jupyter notebooks vs. Python scripts.
+
+### 2027-01-01 — Notebook/script and IDE workflow mastery passed
+
+- 0.2 and 0.3 MASTERED (E-0002/E-0003). GitHub exercise files reviewed; actual runtime output learner-provided or saved in notebook, debugger learner-reported. Stage 0 PRACTICING, Track 2 LOCKED.
+- Today's suggested targets complete; 3/15 Stage 0 topics mastered. Remaining dates unchanged. GitHub-first exercise review preference accepted (ADR-005).
+- Exact continuation: 0.4 package management and pip, then 0.5 Git/GitHub if gate passes.

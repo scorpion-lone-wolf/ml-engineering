@@ -7,13 +7,13 @@
 - **Track:** Track 1 — Classical ML + Production ML/MLOps
 - **State:** PRACTICING
 - **Current stage:** Stage 0 — Environment and Engineering Setup
-- **Current topic:** 0.2 — Jupyter notebooks vs. Python scripts (not started; next lesson)
-- **Last verified checkpoint:** 0.1 — Python Environment Setup MASTERED; 0.1.11 practical lab and final gate passed on 2026-12-31
+- **Current topic:** 0.4 — Package management and pip (not started; next lesson)
+- **Last verified checkpoint:** 0.2 Jupyter notebooks vs. Python scripts and 0.3 IDE workflow MASTERED (2027-01-01); 0.1 previously mastered
 - **Unresolved core prerequisite gaps:** None demonstrated as blocking next topic
 - **Needs review:** individual sys.path entries deferred by learner; reinforce header/native extension return conversion briefly when relevant. Both are non-blocking review items; 0.1 practical scope is mastered.
 - **Reset rule:** Previous-run exercises, commits, and historical Git evidence may remain in the repository, but they do **not** count as mastery evidence for this run unless the learner demonstrates the competency again after this reset.
   - *Update 2026-12-12:* pre-reset exercise folders were later removed from the working tree (commit `e747339`); they now exist only in Git history. `docs/PROGRAM_STATUS.md` has been corrected to match this fresh run.
-- **Last updated:** 2026-12-31
+- **Last updated:** 2027-01-01
 
 ## Learner Baseline
 
@@ -108,7 +108,7 @@ If a supposedly "basic" linear-algebra/calculus concept is shaky when needed, te
 
 | Stage | Learning Status | Conceptual | Math/Stats | Coding | Applied Reasoning | Notes |
 |---|---|---:|---:|---:|---:|---|
-| 0 — Environment/Engineering Setup | PRACTICING | 0.1 mastered (with non-blocking deferrals) | N/A | Environment lab verified from learner terminal screenshots | Integrated troubleshooting and final prediction gate passed | Next 0.2; remaining Stage 0 topics pending |
+| 0 — Environment/Engineering Setup | PRACTICING | 0.1–0.3 mastered (non-blocking deferrals retained) | N/A | Environment, notebook/script/module, IDE execution and debugger exercises | Final gates passed for 0.1–0.3 | Next 0.4; remaining Stage 0 topics pending |
 | 1 — ML Python Ecosystem | NOT STARTED | Individual sys.path entries | Learner explicitly deferred detailed breakdown; fundamentals passed | Revisit during module/import/project structure work | NEEDS REVIEW |
 | Native headers/include and return conversion | Header declarations, compilation and Python/C representation checks passed; final conversion question not answered before learner requested move on | Revisit briefly only when native dependency/build issues arise | NEEDS REVIEW | |
 | 2 — SQL/Data Handling | NOT STARTED | — | — | — | — | |
@@ -215,6 +215,18 @@ For important topics, keep compact retention notes:
 
 ---
 
+### 0.2 Jupyter notebooks vs. Python scripts — MASTERED, 2027-01-01
+- Correctly predicted persistent kernel variables on repeated execution, source edits without execution, NameError after restart and out-of-order dependencies. Explained restart-and-run-all, exploration vs automated execution, shared preprocessing and training-serving skew risk (not every out-of-range prediction necessarily fails).
+- Installed and verified ipykernel in project environment; selected VS Code notebook kernel and confirmed Python 3.12.0, NumPy 2.6.0 and project paths. Notebook screenshots demonstrated stale filtered data `[40, 50]` / 45.0 versus recomputation `[30, 40, 50]` / 40.0. Learner correctly predicted fresh-kernel behavior.
+- Script executions at thresholds 30 and 40 matched expected outputs; independently corrected list-vs-element TypeError. Implemented reusable `filter_ages(ages, min_age)` and imported it into notebook and script; explained why return is preferable to print. GitHub source and saved notebook outputs verified at `9b1b5d9239c86a5add9926e51ace028365411540` (E-0002). Final four-question mastery gate passed; no independent runtime execution claimed.
+
+### 0.3 IDE workflow — MASTERED, 2027-01-01
+- Distinguished shell PATH, IDE-selected interpreter and notebook kernel; corrected initial confusion of NumPy version versus Python version. Diagnosed static import warnings vs runtime, checked interpreter first, explained relative workspace paths and portability. No repository-wide VS Code settings change was required or claimed.
+- `verify_ide.py` source verified in GitHub at `9b1b5d9239c86a5add9926e51ace028365411540`. Learner-pasted Run Python File output confirms project executable, Python 3.12.0 and NumPy 2.6.0; notebook and terminal paths verified separately (E-0003).
+- Debugger: corrected initial Step Into misconception; learner reported entering preprocessing.py with ages `[20, 30, 40, 50]`, min_age 40, and caller assignment not yet completed. Step Out was explained; actual Step Out output not supplied. Final integrated five-question gate passed, including kernel selection, interpreter verification and Step Into. Debugger evidence is learner-reported, not independently executed. No Stage 0 completion claimed.
+
+---
+
 ## Evidence Format for Mastery Entries (Addition)
 
 When a topic is marked mastered, needs review, or a gap is closed, record:
@@ -229,11 +241,11 @@ When a topic is marked mastered, needs review, or a gap is closed, record:
 
 ### Next Teaching Step
 
-Resume 0.2 — Jupyter notebooks vs. Python scripts. Start with the concrete problem of exploratory work versus repeatable execution; teach one concept at a time, check understanding, and do not repeat completed 0.1. Read docs/WEEKLY_PLAN.md for weekly goals; no skipping gates.
+Start 0.4 with direct vs. transitive dependencies and the problem of compatible versions/dependency resolution. Verify already-demonstrated pip/interpreter knowledge briefly rather than repeat 0.1–0.3; teach one concept at a time. Cover pip fundamentals before pyproject.toml and uv per ADR-001. After the 0.4 gate, move to 0.5 Git/GitHub. Read docs/WEEKLY_PLAN.md for weekly goals; no skipping gates.
 
 ### Practice Before/With Next Lesson
 
-Use the existing local Stage 0 environment for a small notebook-versus-script exercise; have the learner execute and compare the same simple Python workflow in both forms, explain when to use each and when to extract reusable logic into modules. Guide setup only as needed; require evidence before closing 0.2. Do not advance to 0.3 until its gate passes.
+Use the existing Stage 0 project-local Conda .venv to inspect installed packages and their dependency metadata (e.g., pip list/show/check), predict effects of installs/version constraints, and verify outcomes with small safe exercises. Use a disposable environment for intentional conflicts if needed. Require learner reasoning and actual evidence; review pushed code and accept pasted terminal outputs per ADR-005. No Stage 0 completion until template and gate pass.
 
 ---
 
@@ -258,3 +270,9 @@ Use the existing local Stage 0 environment for a small notebook-versus-script ex
 - Seven-step 0.1.11 lab passed with terminal screenshots, reasoning and final prediction gate; detailed evidence recorded in the mastery notes above. 0.1 MASTERED; Stage 0 remains PRACTICING.
 - Pip mismatch misconception reassessed and resolved; stronger version/path checks reinforced. Non-blocking review items retained. No actual source artifact or study hours supplied.
 - Next: 0.2 Jupyter notebooks vs. Python scripts; no restart of completed environment topics.
+
+### 2027-01-01 — Notebook/script and IDE workflow mastery
+
+- 0.2 and 0.3 MASTERED; practical evidence E-0002 and E-0003 recorded. Today's suggested targets completed. Stage 0 remains PRACTICING; non-blocking deferrals from 0.1 retained.
+- Learner requested GitHub-based source review in place of routine screenshots; accepted workflow recorded in ADR-005. Runtime evidence may be pasted; repository inspection does not prove execution.
+- Exact next: 0.4 package management and pip; then 0.5 Git/GitHub if mastery permits. No actual study hours reported.

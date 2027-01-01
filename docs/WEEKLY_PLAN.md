@@ -54,11 +54,24 @@
 | 42 | 2027-10-15 to 2027-10-21 | Portfolio E | Production NLP/information extraction system beyond showcase: baselines, fine-tuning, evaluation, deployment and monitoring. |
 | 43 | 2027-10-22 to 2027-10-28 | Track 2 gate | Complete both DL portfolios and any remaining required stage work; interview/readiness review, final audit, remediation and contingency. |
 
-## Upcoming week — Week 1 (2027-01-01 to 2027-01-07)
+## Current week — Week 1 (2027-01-01 to 2027-01-07)
 
 - Completed before Week 1: 0.1 Python Environment Setup, including practical 0.1.11 lab and final mastery check (2026-12-31; E-0001). No need to repeat the environment lab. The project-local Conda .venv stays untracked.
-- Immediate next step and remaining Week 1 targets, in curriculum order: 0.2 notebooks vs scripts; 0.3 IDE workflow; 0.4 pip fundamentals and tooling, 0.5 Git/GitHub, 0.6 Linux, 0.7 structure, 0.8 dependency files/locking, 0.9–0.15 config/env vars/logging/debugging/testing/clean code/reproducibility. Use one reusable template. Exact ordering/depth remains subject to canonical stage and ADR-001 (pip → pyproject → uv).
+- Completed Jan 1: 0.2 notebooks vs scripts and 0.3 IDE workflow (E-0002/E-0003); 3/15 Stage 0 topics mastered including pre-week 0.1. Topic count is not effort or overall mastery percentage.
+- Immediate next step and remaining Week 1 targets, in curriculum order: 0.4 pip fundamentals and tooling, 0.5 Git/GitHub, 0.6 Linux, 0.7 structure, 0.8 dependency files/locking, 0.9–0.15 config/env vars/logging/debugging/testing/clean code/reproducibility. Use one reusable template. Exact ordering/depth remains subject to canonical stage and ADR-001 (pip → pyproject → uv).
 - End-of-week target: reproducible project template with README, safe config, versioned dependencies, logs, tests and clean recreation evidence; stage gate only if demonstrated. If not, carry remaining work into Week 2; adjust downstream targets. No fixed hours have been committed by learner.
+
+### Suggested daily breakdown (not mandatory; gates override dates)
+
+| Date | Target | Status as of Jan 1 |
+|---|---|---|
+| Jan 1 | 0.2 notebooks/scripts; 0.3 IDE workflow | MASTERED |
+| Jan 2 | 0.4 pip/package management; 0.5 Git/GitHub | Pending |
+| Jan 3 | 0.6 Linux/CLI; 0.7 project structure | Pending |
+| Jan 4 | 0.8 dependency files, pyproject.toml, uv/locking | Pending |
+| Jan 5 | 0.9–0.11 config, environment variables, logging | Pending |
+| Jan 6 | 0.12–0.14 debugging, testing, clean code | Pending |
+| Jan 7 | 0.15 reproducibility; reusable template and final Stage 0 gate | Pending |
 
 ## Weekly review log (append only)
 
@@ -67,3 +80,5 @@
 - 2026-12-30: learner requested January 1, 2027 as the schedule start. Shifted all 43 weeks by two days; existing learning evidence and scope unchanged. December 30–31 are outside the formal weekly schedule.
 
 - 2026-12-31 (pre-Week 1): 0.1 mastered with terminal screenshots and final reasoning gate; E-0001 recorded in ML milestone status. Remaining Week 1 target: 0.2–0.15 and reusable template/gate. Actual hours not provided. No week elapsed; no schedule revision or carryover needed; 43-week dates remain targets.
+
+- 2027-01-01: 0.2 and 0.3 mastered; E-0002/E-0003 verified against learner submissions and GitHub files. Jan 1 suggested target complete; 3/15 topics mastered including pre-week 0.1. Next 0.4 then 0.5 for Jan 2, subject to gates. Actual hours not supplied; no carryover or date revision required yet. Stage 0 deliverable pending.
